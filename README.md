@@ -3,6 +3,7 @@
 This is my personal Portfolio Website, built to showcase my skills, projects, and contact information in a professional and interactive way.
 
 ✨ Features
+----
 
 📌 Responsive Design – Works seamlessly on desktop, tablet, and mobile.
 
@@ -15,7 +16,7 @@ This is my personal Portfolio Website, built to showcase my skills, projects, an
 📞 Contact Section – Easy access to Email, LinkedIn, and Phone.
 
 🎨 Bootstrap + Custom CSS – Clean, modern UI with hover effects.
-=====
+---
 
 🛠 Tech Stack
 
@@ -32,7 +33,7 @@ JavaScript
 🚀 Live Demo
 
 👉 Click here to view my portfolio
- (replace with deployed link)
+ [(https://karthikpatel01.github.io/MyPortfolio/)]
 
 📬 Contact
 
